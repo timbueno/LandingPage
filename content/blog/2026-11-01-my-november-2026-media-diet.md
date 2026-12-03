@@ -39,7 +39,7 @@ Heres what else I was up to last month:
 
 🍿 The Mosquito Bowl. 
 
-🍿Dig.
+🍿 Dig.
 
 
 
