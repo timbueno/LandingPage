@@ -13,7 +13,7 @@ Heres what else I was up to last month:
 
 🍿 Johnny Mnemonic. 
 
-📺Blade Runner 2099.
+📺 Blade Runner 2099.
 
 
 
