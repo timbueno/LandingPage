@@ -11,7 +11,9 @@ Heres what else I was up to last month:
 
 Clayface.
 
-Johnny Mneumoni
+Johnny Mnemonic. 
+
+
 
 
 
