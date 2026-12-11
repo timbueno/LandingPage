@@ -11,7 +11,7 @@ Heres what else I was up to last month:
 
 🍿 Clayface.
 
-Johnny Mnemonic. 
+🍿 Johnny Mnemonic. 
 
 Blade Runner 2099.
 
