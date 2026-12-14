@@ -15,7 +15,9 @@ Heres what else I was up to last month:
 
 📺 Blade Runner 2099.
 
-Klara and the Sun.
+🍿 Klara and the Sun.
+
+
 
 
 
